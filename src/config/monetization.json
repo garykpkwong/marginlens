@@ -1,0 +1,89 @@
+{
+  "siteName": "MarginLens",
+  "tagline": "True seller profit, fee & break-even ROAS calculators",
+  "siteUrl": "https://marginlens.example",
+  "contactEmail": "hello@marginlens.example",
+  "lastVerifiedDate": "2026-12-28",
+  "adsense": {
+    "enabled": false,
+    "publisherId": "ca-pub-XXXXXXXXXXXXXXXX",
+    "slots": {
+      "belowCalculator": "",
+      "inContent": "",
+      "footer": ""
+    }
+  },
+  "affiliates": {
+    "disclosureShort": "Editorial tool recommendations below link to official sites. If partner IDs are enabled by the site owner, qualifying sign-ups may earn a commission at no extra cost to you.",
+    "recommendations": [
+      {
+        "id": "shopify",
+        "name": "Shopify",
+        "category": "Storefront",
+        "bestFor": "DTC brands migrating off high marketplace fees",
+        "url": "https://www.shopify.com/",
+        "affiliateUrl": "",
+        "cta": "Explore Shopify",
+        "platforms": ["shopify", "etsy", "amazon-fba", "tiktok-shop", "ebay"]
+      },
+      {
+        "id": "shipstation",
+        "name": "ShipStation",
+        "category": "Shipping",
+        "bestFor": "Discounted carrier labels & batch fulfillment automation",
+        "url": "https://www.shipstation.com/",
+        "affiliateUrl": "",
+        "cta": "Compare Shipping Rates",
+        "platforms": ["shopify", "etsy", "ebay", "woocommerce", "tiktok-shop"]
+      },
+      {
+        "id": "klaviyo",
+        "name": "Klaviyo",
+        "category": "Retention",
+        "bestFor": "Email & SMS flows that lower blended CAC and lift LTV",
+        "url": "https://www.klaviyo.com/",
+        "affiliateUrl": "",
+        "cta": "View Retention Tools",
+        "platforms": ["shopify", "woocommerce", "tiktok-shop", "stripe-direct"]
+      },
+      {
+        "id": "quickbooks",
+        "name": "QuickBooks Online",
+        "category": "Accounting",
+        "bestFor": "Automated COGS tracking, fee reconciliation & tax prep",
+        "url": "https://quickbooks.intuit.com/",
+        "affiliateUrl": "",
+        "cta": "See Accounting Plans",
+        "platforms": ["shopify", "etsy", "amazon-fba", "ebay", "woocommerce", "stripe-direct", "gumroad", "tiktok-shop"]
+      },
+      {
+        "id": "wise",
+        "name": "Wise Business",
+        "category": "FX & Payouts",
+        "bestFor": "Cutting 1.5%–3% cross-border supplier & payout FX markups",
+        "url": "https://wise.com/business/",
+        "affiliateUrl": "",
+        "cta": "Check FX Fees",
+        "platforms": ["shopify", "amazon-fba", "etsy", "ebay", "stripe-direct", "gumroad", "woocommerce", "tiktok-shop"]
+      },
+      {
+        "id": "stripe",
+        "name": "Stripe",
+        "category": "Payments",
+        "bestFor": "Direct checkout with zero platform referral commissions",
+        "url": "https://stripe.com/",
+        "affiliateUrl": "",
+        "cta": "Explore Stripe",
+        "platforms": ["stripe-direct", "woocommerce", "gumroad"]
+      }
+    ]
+  },
+  "sponsor": {
+    "enabled": false,
+    "label": "Featured Partner",
+    "headline": "Reach active ecommerce sellers & indie operators",
+    "description": "Direct monthly sponsor slot — 100% ad-blocker resistant.",
+    "url": "mailto:hello@marginlens.example",
+    "cta": "Sponsor MarginLens"
+  }
+}

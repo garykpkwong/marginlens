@@ -1,0 +1,234 @@
+[
+  {
+    "id": "apparel",
+    "name": "Apparel & Fashion",
+    "shortName": "Apparel",
+    "description": "Clothing, activewear, outerwear, and seasonal fashion goods with high sizing-driven return rates.",
+    "defaults": {
+      "price": 58.0,
+      "shippingCharged": 0.0,
+      "cogs": 21.0,
+      "packaging": 1.25,
+      "shippingCost": 5.80,
+      "returnRate": 24.0,
+      "returnLossPct": 35.0,
+      "adSpend": 11.50,
+      "monthlyOrders": 220
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "45%–65%",
+      "typicalReturnRate": "20%–35%",
+      "typicalCogsPct": "35%–55%",
+      "primaryRisk": "Size bracketing returns and reverse logistics erode paper gross margins quickly."
+    },
+    "nicheChecklist": [
+      "Add exact garment measurements (pit-to-pit, inseam) on product pages to curb size bracketing returns.",
+      "Model return loss conservatively at 30%–40% of order value to cover restocking and damaged polybags.",
+      "Bundle complementary pieces (e.g., 2-pack tees) to raise AOV without doubling outbound shipping.",
+      "Keep first-order break-even ROAS well below your paid social average before scaling spend."
+    ]
+  },
+  {
+    "id": "jewelry",
+    "name": "Jewelry & Accessories",
+    "shortName": "Jewelry",
+    "description": "Rings, necklaces, watches, and fashion accessories featuring lightweight shipping and strong perceived value.",
+    "defaults": {
+      "price": 65.0,
+      "shippingCharged": 0.0,
+      "cogs": 18.0,
+      "packaging": 2.40,
+      "shippingCost": 4.40,
+      "returnRate": 10.0,
+      "returnLossPct": 25.0,
+      "adSpend": 12.00,
+      "monthlyOrders": 180
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "55%–75%",
+      "typicalReturnRate": "8%–15%",
+      "typicalCogsPct": "25%–45%",
+      "primaryRisk": "Gifting seasonality swings demand while gift boxes and insured shipping add quiet per-order cost."
+    },
+    "nicheChecklist": [
+      "Include rigid gift boxes, velvet pouches, and polishing cloths directly in your packaging cost line.",
+      "Budget for signature/insurance add-ons on orders above $150 to avoid porch-pirate write-offs.",
+      "Test gift-set upsells during Q4, Valentine's Day, and Mother's Day to absorb spiking ad CPMs.",
+      "Compare category referral tiers carefully—jewelry can carry different rates on eBay and TikTok Shop."
+    ]
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty & Skincare",
+    "shortName": "Beauty",
+    "description": "Cosmetics, serums, haircare, and personal care items characterized by low return rates and strong repeat orders.",
+    "defaults": {
+      "price": 44.0,
+      "shippingCharged": 4.95,
+      "cogs": 10.50,
+      "packaging": 1.60,
+      "shippingCost": 4.90,
+      "returnRate": 6.0,
+      "returnLossPct": 60.0,
+      "adSpend": 11.00,
+      "monthlyOrders": 320
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "60%–80%",
+      "typicalReturnRate": "3%–12%",
+      "typicalCogsPct": "20%–40%",
+      "primaryRisk": "Low manufacturing cost fuels fierce ad auctions, driving up customer acquisition cost (CAC)."
+    },
+    "nicheChecklist": [
+      "Account for opened skincare items being unsellable (high loss % per return) even with low return frequency.",
+      "Track 60-day and 90-day repurchase LTV—first-order break-even can work only if subscriptions stick.",
+      "Include leak-proof seals, liners, and cold-weather insulation in packaging estimates.",
+      "Separate creator seeding COGS from paid ad spend so true blended CAC stays honest."
+    ]
+  },
+  {
+    "id": "supplements",
+    "name": "Supplements & Wellness",
+    "shortName": "Supplements",
+    "description": "Vitamins, powders, gummies, and nutrition products optimized for recurring refills and high LTV.",
+    "defaults": {
+      "price": 49.0,
+      "shippingCharged": 0.0,
+      "cogs": 14.00,
+      "packaging": 1.35,
+      "shippingCost": 5.20,
+      "returnRate": 7.0,
+      "returnLossPct": 70.0,
+      "adSpend": 13.50,
+      "monthlyOrders": 260
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "55%–70%",
+      "typicalReturnRate": "5%–10%",
+      "typicalCogsPct": "30%–45%",
+      "primaryRisk": "Third-party testing, compliance labeling, and churn rate determine whether paid acquisition pays back."
+    },
+    "nicheChecklist": [
+      "Amortize third-party lab testing (COA) and compliance label updates into your COGS per unit.",
+      "Price 30-day starter bottles to protect cash flow even if a customer cancels after month one.",
+      "Incentivize 3-month bundles to cut shipping-to-revenue ratio by over 50%.",
+      "Write off returned consumable bottles at 70%–100% loss since opened units cannot be resold."
+    ]
+  },
+  {
+    "id": "electronics",
+    "name": "Consumer Electronics",
+    "shortName": "Electronics",
+    "description": "Gadgets, cables, chargers, audio gear, and tech accessories with tight hardware margins.",
+    "defaults": {
+      "price": 79.0,
+      "shippingCharged": 0.0,
+      "cogs": 48.0,
+      "packaging": 1.85,
+      "shippingCost": 6.40,
+      "returnRate": 12.0,
+      "returnLossPct": 35.0,
+      "adSpend": 8.00,
+      "monthlyOrders": 160
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "15%–30%",
+      "typicalReturnRate": "10%–15%",
+      "typicalCogsPct": "70%–85%",
+      "primaryRisk": "Thin initial gross margin leaves almost no buffer for high ad fees or defect replacements."
+    },
+    "nicheChecklist": [
+      "Pair low-margin hero hardware with high-margin accessories (cases, adapters, cables) to lift blended margin.",
+      "Model warranty replacements and open-box liquidation losses inside your return rate reserve.",
+      "Double-check lithium-battery shipping surcharges and hazmat labeling expenses.",
+      "Tight margins make lower-referral platforms (or direct Shopify/Stripe) dramatically more profitable."
+    ]
+  },
+  {
+    "id": "home-goods",
+    "name": "Home Goods & Decor",
+    "shortName": "Home Goods",
+    "description": "Kitchen tools, lamps, storage, linens, and decor where dimensional weight drives fulfillment cost.",
+    "defaults": {
+      "price": 72.0,
+      "shippingCharged": 7.95,
+      "cogs": 31.0,
+      "packaging": 2.90,
+      "shippingCost": 9.80,
+      "returnRate": 14.0,
+      "returnLossPct": 45.0,
+      "adSpend": 10.00,
+      "monthlyOrders": 150
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "40%–55%",
+      "typicalReturnRate": "10%–20%",
+      "typicalCogsPct": "45%–60%",
+      "primaryRisk": "Dimensional-weight carrier fees and transit breakage quickly wipe out fragile SKU profit."
+    },
+    "nicheChecklist": [
+      "Measure packed outer box dimensions (L×W×H) to price based on DIM weight, not scale weight.",
+      "Factor double-wall boxes, foam inserts, and breakage replacement rates into packaging/returns.",
+      "Watch marketplace fees calculated on shipping—charging $10 shipping adds to referral fee bases.",
+      "Prioritize flat-packable designs that shrink storage and carrier tier surcharges."
+    ]
+  },
+  {
+    "id": "handmade-crafts",
+    "name": "Handmade & Print-on-Demand",
+    "shortName": "Handmade & POD",
+    "description": "Artisanal goods, custom gifts, candles, mugs, and print-on-demand apparel or wall art.",
+    "defaults": {
+      "price": 34.0,
+      "shippingCharged": 5.50,
+      "cogs": 11.50,
+      "packaging": 1.15,
+      "shippingCost": 5.30,
+      "returnRate": 5.0,
+      "returnLossPct": 55.0,
+      "adSpend": 5.50,
+      "monthlyOrders": 200
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "50%–68%",
+      "typicalReturnRate": "3%–8%",
+      "typicalCogsPct": "32%–50%",
+      "primaryRisk": "Unpaid maker labor time and mispriced customization options shrink true hourly take-home."
+    },
+    "nicheChecklist": [
+      "Include your own crafting/packing labor at a real hourly wage inside COGS so the shop scales sustainably.",
+      "Charge extra for rush personalization rather than absorbing overtime or express shipping.",
+      "Verify fee stacking on low-price items ($15–$35)—fixed per-order fees bite much harder under $30.",
+      "Build bundle tiers (buy 2 save 10%) so one shipping label carries double the contribution margin."
+    ]
+  },
+  {
+    "id": "digital-products",
+    "name": "Digital Products & Templates",
+    "shortName": "Digital Products",
+    "description": "Ebooks, Notion templates, UI kits, presets, spreadsheets, and downloadable software assets.",
+    "defaults": {
+      "price": 29.0,
+      "shippingCharged": 0.0,
+      "cogs": 0.0,
+      "packaging": 0.0,
+      "shippingCost": 0.0,
+      "returnRate": 3.0,
+      "returnLossPct": 100.0,
+      "adSpend": 4.00,
+      "monthlyOrders": 250
+    },
+    "benchmarks": {
+      "typicalGrossMargin": "85%–97%",
+      "typicalReturnRate": "1%–5%",
+      "typicalCogsPct": "0%–5%",
+      "primaryRisk": "Fixed per-transaction fees hit low-ticket items hard, while MoR vs DIY tax handling adds hidden trade-offs."
+    },
+    "nicheChecklist": [
+      "Bundle mini $7 templates into $29–$49 toolkits—fixed fees drop from ~15% of revenue to under 3%.",
+      "Weigh a Merchant of Record fee (tax/VAT handled for you) against direct Stripe plus manual tax filing.",
+      "Set refund loss at 100% since refunded digital downloads cannot be recovered into inventory.",
+      "Pair organic SEO/YouTube tutorials with direct links to capture 85%+ net margin without ad spend."
+    ]
+  }
+]

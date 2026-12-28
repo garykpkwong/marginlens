@@ -1,0 +1,351 @@
+[
+  {
+    "id": "shopify",
+    "name": "Shopify Basic",
+    "shortName": "Shopify",
+    "badge": "Owned Store",
+    "summary": "Direct-to-consumer storefront with Shopify Payments domestic rates (2.9% + $0.30) and zero platform referral fee—or an extra 2.0% surcharge if using a third-party gateway.",
+    "url": "https://www.shopify.com/pricing",
+    "defaultMonthlySubscription": 39,
+    "annualMonthlyEquivalent": 29,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 0.0,
+      "referralAppliesToShipping": false,
+      "referralCap": null,
+      "processingPct": 2.9,
+      "processingFixed": 0.30,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "Third-party gateway (+2.0% Shopify fee)",
+      "altToggleDescription": "Adds Shopify Basic's 2.0% surcharge when you process orders outside Shopify Payments.",
+      "altToggleType": "addReferralPct",
+      "altToggleValue": 2.0,
+      "secondaryToggleLabel": "International card (+1.0% + 1.5% FX)",
+      "secondaryToggleDescription": "Applies Shopify's 1.0% international card fee and 1.5% currency conversion fee.",
+      "secondaryToggleType": "addProcessingPct",
+      "secondaryToggleValue": 2.5
+    },
+    "categoryReferralOverrides": {},
+    "feeNotes": [
+      "Basic plan: $39/mo billed monthly ($29/mo billed annually).",
+      "Shopify Payments online US card rate: 2.9% + $0.30 per order (no extra transaction fee).",
+      "Third-party gateway surcharge: +2.0% on Basic plan on top of gateway fees."
+    ],
+    "leaks": [
+      "Stacking paid apps ($100–$300/mo) before unit margin clears $25/order quietly erodes net profit.",
+      "Using PayPal standalone or external gateways triggers Basic's +2.0% surcharge on every sale.",
+      "Rising Meta/Google CAC without automated email retention compresses first-order contribution.",
+      "Free shipping thresholds set below AOV + average fulfillment cost force sellers to absorb freight."
+    ]
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy",
+    "shortName": "Etsy",
+    "badge": "Marketplace",
+    "summary": "Multi-layered seller fees combining a $0.20 listing fee, 6.5% transaction fee on item + shipping, and 3.0% + $0.25 Etsy Payments processing—plus optional 15% (or mandatory 12%) Offsite Ads.",
+    "url": "https://www.etsy.com/legal/fees/",
+    "defaultMonthlySubscription": 0,
+    "annualMonthlyEquivalent": 0,
+    "fees": {
+      "listingFixed": 0.20,
+      "referralPct": 6.5,
+      "referralAppliesToShipping": true,
+      "referralCap": null,
+      "processingPct": 3.0,
+      "processingFixed": 0.25,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "Offsite Ads triggered (+15%, shops under $10k/yr)",
+      "altToggleDescription": "Applies Etsy's 15% Offsite Ads fee (capped at $100 per item) for attributed external ad orders.",
+      "altToggleType": "addReferralPctCapped",
+      "altToggleValue": 15.0,
+      "altToggleCap": 100.0,
+      "exclusiveToggles": true,
+      "secondaryToggleLabel": "Mandatory Offsite Ads (+12%, shops $10k+/yr)",
+      "secondaryToggleDescription": "Applies the 12% reduced rate for shops exceeding $10,000 in trailing 12-month sales.",
+      "secondaryToggleType": "addReferralPctCapped",
+      "secondaryToggleValue": 12.0,
+      "secondaryToggleCap": 100.0
+    },
+    "categoryReferralOverrides": {},
+    "feeNotes": [
+      "Listing fee: $0.20 per published or renewed listing (multi-quantity sales trigger $0.20 auto-renewal).",
+      "Transaction fee: 6.5% of total buyer payment including shipping & gift wrap.",
+      "Etsy Payments (US): 3.0% + $0.25 per transaction on grand total.",
+      "Offsite Ads: 15% (<$10k/yr, optional) or 12% ($10k+/yr, mandatory), capped at $100 per item."
+    ],
+    "leaks": [
+      "Forgetting that the 6.5% transaction fee applies to buyer-paid shipping as well as item price.",
+      "Underpricing listings without buffering the mandatory 12% Offsite Ads fee once past $10k/yr.",
+      "Auto-renewing low-converting multi-quantity variants at $0.20 per sale/4-month cycle.",
+      "Absorbing 'free shipping' promos without rolling carrier postage into item retail price."
+    ]
+  },
+  {
+    "id": "amazon-fba",
+    "name": "Amazon FBA",
+    "shortName": "Amazon FBA",
+    "badge": "Fulfilled",
+    "summary": "High-intent marketplace pairing category referral fees (typically 8%–15%) with per-unit FBA pick, pack & ship fees plus Amazon's 3.5% fuel and logistics surcharge.",
+    "url": "https://sell.amazon.com/pricing",
+    "defaultMonthlySubscription": 39.99,
+    "annualMonthlyEquivalent": 39.99,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 15.0,
+      "referralAppliesToShipping": true,
+      "referralCap": null,
+      "processingPct": 0.0,
+      "processingFixed": 0.0,
+      "processingAppliesToShipping": false,
+      "fulfillmentFixed": 4.25,
+      "fulfillmentSurchargePct": 3.5,
+      "altToggleLabel": "Holiday peak fulfillment (+$0.45/unit avg)",
+      "altToggleDescription": "Models Amazon's Oct 15 – Jan 14 peak season fulfillment fee adjustment.",
+      "altToggleType": "addFulfillmentFixed",
+      "altToggleValue": 0.45,
+      "secondaryToggleLabel": "Large standard tier (+$1.75/unit)",
+      "secondaryToggleDescription": "Steps fulfillment baseline up from small standard (~$4.25) toward heavier large standard (~$6.00).",
+      "secondaryToggleType": "addFulfillmentFixed",
+      "secondaryToggleValue": 1.75
+    },
+    "categoryReferralOverrides": {
+      "electronics": 8.0,
+      "beauty": 8.0,
+      "supplements": 8.0,
+      "digital-products": 15.0
+    },
+    "feeNotes": [
+      "Professional selling plan: $39.99/mo (recommended over $0.99/unit Individual fee once selling 40+ units/mo).",
+      "Standard US referral fee: typically 15% (8% for select electronics, beauty & supplements under low-price tiers; verify exact ASIN).",
+      "Baseline small-to-large standard FBA fulfillment: roughly $3.20–$6.00+ per unit plus a 3.5% fuel & logistics surcharge.",
+      "Peak holiday rates apply annually from Oct 15 through Jan 14."
+    ],
+    "leaks": [
+      "Box dimensions drifting 0.25 inches past a size tier can jump FBA fulfillment costs by $1.75–$3.50/unit.",
+      "Ignoring TACoS (Total Advertising Cost of Sales) when PPC cannibalizes organic rank.",
+      "Aged-inventory storage surcharges and removal fees on slow-moving SKUs after 180+ days.",
+      "Refund administration fees and unrecoverable return processing on high-return categories."
+    ]
+  },
+  {
+    "id": "tiktok-shop",
+    "name": "TikTok Shop",
+    "shortName": "TikTok Shop",
+    "badge": "Social Commerce",
+    "summary": "Low 6.0% US base referral fee paired with creator-affiliate commissions (commonly 10%–20%), making affiliate payout discipline the #1 driver of net profit.",
+    "url": "https://seller-us.tiktok.com/",
+    "defaultMonthlySubscription": 0,
+    "annualMonthlyEquivalent": 0,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 6.0,
+      "referralAppliesToShipping": true,
+      "referralCap": null,
+      "processingPct": 2.0,
+      "processingFixed": 0.0,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "Creator affiliate commission (+15%)",
+      "altToggleDescription": "Adds a typical 15% open-collab creator commission on attributed video or LIVE orders.",
+      "altToggleType": "addReferralPct",
+      "altToggleValue": 15.0,
+      "exclusiveToggles": true,
+      "secondaryToggleLabel": "Aggressive creator tier (+20% instead of 0%)",
+      "secondaryToggleDescription": "Models high-commission creator pushes common in beauty and supplements.",
+      "secondaryToggleType": "addReferralPct",
+      "secondaryToggleValue": 20.0
+    },
+    "categoryReferralOverrides": {
+      "jewelry": 5.0
+    },
+    "feeNotes": [
+      "Standard US referral fee: 6.0% of total order including buyer-paid shipping (some categories like select jewelry start at 5.0%).",
+      "Estimated payment processing overhead modeled around ~2.0%.",
+      "Creator affiliate commissions (often 10%–20%) are usually the largest variable cost beyond COGS."
+    ],
+    "leaks": [
+      "Setting 20% creator commissions while also running paid Spark Ads on the same SKU double-pays acquisition.",
+      "Free sample seeding cost (COGS + shipping) rarely gets amortized into unit economics.",
+      "Flash-sale coupons stacking with affiliate commission rates calculated on pre-discount price.",
+      "Fast SLA shipping requirements causing expedited carrier surcharges during viral spikes."
+    ]
+  },
+  {
+    "id": "ebay",
+    "name": "eBay",
+    "shortName": "eBay",
+    "badge": "Marketplace",
+    "summary": "Tiered Final Value Fee around 13.6% on the first $7,500 (2.35% above) applied to total buyer payment including shipping, plus a $0.30–$0.40 per-order fixed fee.",
+    "url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+    "defaultMonthlySubscription": 0,
+    "annualMonthlyEquivalent": 0,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 13.6,
+      "referralAppliesToShipping": true,
+      "referralCap": null,
+      "referralTierThreshold": 7500,
+      "referralTierOverPct": 2.35,
+      "processingPct": 0.0,
+      "processingFixed": 0.40,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "Promoted Listings ad rate (+5.0%)",
+      "altToggleDescription": "Adds a conservative 5% Promoted Listings Standard ad fee on the total order.",
+      "altToggleType": "addReferralPct",
+      "altToggleValue": 5.0,
+      "secondaryToggleLabel": "High-value tier / Store fee discount (-1.3%)",
+      "secondaryToggleDescription": "Approximates lower FVF percentages available to paid eBay Store subscribers in select categories.",
+      "secondaryToggleType": "addReferralPct",
+      "secondaryToggleValue": -1.3
+    },
+    "categoryReferralOverrides": {
+      "jewelry": 15.0,
+      "digital-products": 13.6
+    },
+    "feeNotes": [
+      "Standard US Final Value Fee: ~13.25%–13.6% up to $7,500 per item (drops to 2.35% above $7,500).",
+      "Fixed per-order fee: typically $0.30–$0.40 depending on order value.",
+      "Final Value Fees apply to total buyer payment including shipping & handling."
+    ],
+    "leaks": [
+      "Enabling dynamic Promoted Listings rates without a cap can silently eat 10%–15% of gross revenue.",
+      "International buyer surcharges (+1.65%) and FX conversion reduce margin on cross-border orders.",
+      "Underestimating dimensional weight on bulky home goods or electronics packaging.",
+      "Return shipping costs on 'Item Not as Described' claims fall on the seller."
+    ]
+  },
+  {
+    "id": "woocommerce",
+    "name": "WooCommerce",
+    "shortName": "WooCommerce",
+    "badge": "Self-Hosted",
+    "summary": "Open-source WordPress storefront with zero platform commission and 2.9% + $0.30 domestic US processing via WooPayments or Stripe—plus modest hosting/plugin overhead.",
+    "url": "https://woocommerce.com/payments/",
+    "defaultMonthlySubscription": 35,
+    "annualMonthlyEquivalent": 25,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 0.0,
+      "referralAppliesToShipping": false,
+      "referralCap": null,
+      "processingPct": 2.9,
+      "processingFixed": 0.30,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "PayPal Checkout (+0.59% + $0.19)",
+      "altToggleDescription": "Adjusts processing from WooPayments/Stripe (2.9%+$0.30) to PayPal Checkout (3.49%+$0.49).",
+      "altToggleType": "addProcessingCombo",
+      "altToggleValue": 0.59,
+      "altToggleFixed": 0.19,
+      "secondaryToggleLabel": "International card (+1.0% + 1.0% FX)",
+      "secondaryToggleDescription": "Models WooPayments' +1.0% international card fee and +1.0% FX conversion fee.",
+      "secondaryToggleType": "addProcessingPct",
+      "secondaryToggleValue": 2.0
+    },
+    "categoryReferralOverrides": {},
+    "feeNotes": [
+      "WooPayments & direct Stripe US domestic card rate: 2.9% + $0.30 per transaction.",
+      "WooPayments charges +1.0% on international cards (vs +1.5% on direct Stripe).",
+      "Hosting, SSL, backups & paid plugins modeled at $35/mo baseline overhead."
+    ],
+    "leaks": [
+      "Renewing unused annual plugins silently adds $300–$1,200/yr to fixed overhead.",
+      "Unmonitored dispute/chargeback fees ($15 each) erode net profit on low-ticket items.",
+      "Slow checkout load times drive up cart abandonment and waste paid ad spend.",
+      "Maintenance hours spent troubleshooting updates carry real opportunity cost."
+    ]
+  },
+  {
+    "id": "gumroad",
+    "name": "Gumroad",
+    "shortName": "Gumroad",
+    "badge": "Merchant of Record",
+    "summary": "Zero monthly fee platform that handles global sales tax/VAT compliance. Direct link sales cost 10% + $0.50 plus card processing (~2.9% + $0.30); Discover marketplace sales cost a flat 30%.",
+    "url": "https://gumroad.com/pricing",
+    "defaultMonthlySubscription": 0,
+    "annualMonthlyEquivalent": 0,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 10.0,
+      "referralFixed": 0.50,
+      "referralAppliesToShipping": false,
+      "referralCap": null,
+      "processingPct": 2.9,
+      "processingFixed": 0.30,
+      "processingAppliesToShipping": false,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "Discover marketplace sale (30% all-in)",
+      "altToggleDescription": "Replaces 10%+$0.50 + processing with Gumroad's flat 30% Discover marketplace rate.",
+      "altToggleType": "replaceWithFlatPct",
+      "altToggleValue": 30.0,
+      "secondaryToggleLabel": "PayPal buyer checkout (+0.59% + $0.19)",
+      "secondaryToggleDescription": "Reflects higher processing cost when buyers pay via PayPal Checkout instead of card.",
+      "secondaryToggleType": "addProcessingCombo",
+      "secondaryToggleFixed": 0.19,
+      "secondaryToggleValue": 0.59
+    },
+    "categoryReferralOverrides": {},
+    "feeNotes": [
+      "Direct sales: 10% + $0.50 Gumroad fee plus payment processing (~2.9% + $0.30 Stripe domestic).",
+      "Discover marketplace sales: flat 30% all-in (includes processing).",
+      "$0 monthly subscription; acts as Merchant of Record for global sales tax/VAT."
+    ],
+    "leaks": [
+      "Selling low-ticket $5–$9 files absorbs fixed fees ($0.80 combined), turning 12.9% into 21%–29% effective cost.",
+      "Affiliate sales pay commission on top of Gumroad's base 10%+$0.50 + processing stack.",
+      "Relying solely on Discover trades 30% of every sale instead of building an owned email list.",
+      "For high-volume sellers ($5k+/mo), self-hosted Stripe + MoR alternatives can save hundreds monthly."
+    ]
+  },
+  {
+    "id": "stripe-direct",
+    "name": "Stripe Direct",
+    "shortName": "Stripe",
+    "badge": "Lowest Fees",
+    "summary": "Pure pay-as-you-go payment processing at 2.9% + $0.30 for US domestic cards with $0 monthly fee and zero platform referral cut—ideal for high-margin digital goods and direct stores.",
+    "url": "https://stripe.com/pricing",
+    "defaultMonthlySubscription": 0,
+    "annualMonthlyEquivalent": 0,
+    "fees": {
+      "listingFixed": 0.0,
+      "referralPct": 0.0,
+      "referralAppliesToShipping": false,
+      "referralCap": null,
+      "processingPct": 2.9,
+      "processingFixed": 0.30,
+      "processingAppliesToShipping": true,
+      "fulfillmentFixed": 0.0,
+      "fulfillmentSurchargePct": 0.0,
+      "altToggleLabel": "International card (+1.5% + 1.0% FX)",
+      "altToggleDescription": "Adds Stripe's 1.5% international card surcharge and 1.0% currency conversion fee.",
+      "altToggleType": "addProcessingPct",
+      "altToggleValue": 2.5,
+      "secondaryToggleLabel": "Stripe Tax automation (+0.5%)",
+      "secondaryToggleDescription": "Adds 0.5% per transaction when enabling automated sales tax calculation.",
+      "secondaryToggleType": "addProcessingPct",
+      "secondaryToggleValue": 0.5
+    },
+    "categoryReferralOverrides": {},
+    "feeNotes": [
+      "Standard US online card rate: 2.9% + $0.30 per successful charge ($0/mo base).",
+      "International cards: +1.5% surcharge; currency conversion: +1.0%.",
+      "Dispute/chargeback fee: $15 per disputed transaction."
+    ],
+    "leaks": [
+      "Not budgeting for sales tax/VAT compliance overhead when selling globally without an MoR.",
+      "Micro-transactions under $10 suffer steep effective fees from the $0.30 fixed component.",
+      "Failing to implement dunning emails or Stripe Adaptive Acceptance leaves involuntary churn unrecovered.",
+      "High dispute ratios (>0.75%) risk monitoring fees or rolling reserves."
+    ]
+  }
+]
