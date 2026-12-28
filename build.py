@@ -253,6 +253,12 @@ class SiteBuilder:
         # Prefix root-relative href="/..." and src="/..." while leaving "//..." protocol-relative URLs intact
         return re.sub(r'((?:href|src)=")/(?!/)', rf'\1{self.base_path}/', markup)
 
+    def verification_head(self) -> str:
+        token = (self.config.get("googleSiteVerification") or "").strip()
+        if token:
+            return f'<meta name="google-site-verification" content="{esc(token)}">'
+        return ""
+
     def adsense_head(self) -> str:
         ad = self.config.get("adsense", {})
         if ad.get("enabled") and ad.get("publisherId") and "XXXX" not in ad["publisherId"]:
@@ -430,6 +436,7 @@ class SiteBuilder:
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/styles.css">
+  {self.verification_head()}
   {self.adsense_head()}
   {ld_scripts}
 </head>
